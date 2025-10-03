@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debora Photography | Situs Web Profesional</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mobirise-icons@2.0.0/style.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/simple-lightbox/2.14.2/simple-lightbox.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ========================================================= */
+        /* VARIABEL CSS KUSTOM DENGAN SKEMA HITAM, MOKA, PUTIH */
+        /* ========================================================= */
+        :root {
+            --paddingTop: 5;
+            --paddingBottom: 5;
+            
+            /* Warna Dasar */
+            --COLOR-HITAM: #1A1A1A; /* Hitam Pekat */
+            --COLOR-MOCA: #967969; /* Moka/Coklat Lembut untuk Aksen */
+            --COLOR-CREAM: #F5F5DC; /* Krem Sangat Terang */
+            --COLOR-PUTIH: #FFFFFF;
+            --COLOR-ABU-TERANG: #FAFAFA;
+
+            /* Penyesuaian Variabel */
+            --bg-value: url('https://images.unsplash.com/photo-1549488344-9d587f0b9911?q=80&w=1920&h=1080&auto=format&fit=crop'); 
+            --card: var(--COLOR-ABU-TERANG); /* Card BG Kustom */
+            --icon: var(--COLOR-MOCA); /* Ikon */
+            --decor: var(--COLOR-MOCA);
+            --primary-color: var(--COLOR-MOCA); /* Warna Aksen Primer */
+            
+            /* Variabel dari blok fitur Mobirise */
+            --container: var(--COLOR-CREAM); /* Container BG - Krem Moka Muda */
+            --mobirise-card: var(--COLOR-PUTIH); /* Card BG - Putih Bersih */
+            --iconColor: var(--COLOR-MOCA); /* Ikon menggunakan warna primer */
+            --border: var(--COLOR-MOCA); /* Border menggunakan warna primer */
+            
+            /* Background Header Baru */
+            --header-bg-color: var(--COLOR-HITAM); /* Hitam untuk Latar Belakang Header */
+            --header-overlay-color: var(--COLOR-HITAM);
+            --header-overlay-opacity: 0.5; /* Turunkan opasitas agar teks putih lebih kontras */
+
+            /* FONT STYLES */
+            --font-heading: 'Playfair Display', serif; 
+            --font-body: 'Poppins', sans-serif; 
+        }
+        
+        /* Mengatur font dasar untuk seluruh dokumen */
+        body {
+            font-family: var(--font-body);
+            color: var(--COLOR-HITAM); /* Teks utama menjadi Hitam */
+        }
+
+        /* Mengatur Font untuk Judul */
+        h1, h2, h3, h4, h5, h6, .display-1, .display-2, .display-4, .display-5, .display-6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+        }
+
+        /* Penyesuaian font untuk tampilan yang lebih modern */
+        .display-1 { font-size: 4.5rem; }
+        .display-2 { font-size: 3.5rem; }
+        .display-4 { font-size: 2rem; font-weight: 600; }
+        .display-5 { font-size: 1.8rem; font-weight: 600;}
+        .display-6 { font-size: 1.25rem; }
+        
+        /* GAYA NAVIGASI */
+        .navbar-dark {
+            background-color: var(--COLOR-HITAM) !important;
+        }
+        .navbar-dark .navbar-nav .nav-link {
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 400;
+        }
+        .navbar-dark .navbar-nav .nav-link:hover {
+            color: var(--primary-color); /* Hover Moka */
+        }
+
+        /* ========================================================= */
+        /* GAYA DARI BLOK HEADER BARU */
+        /* ========================================================= */
+        section {
+            position: relative;
+            z-index: 10;
+        }
+        
+        .header1.visualm5 {
+            background-color: var(--header-bg-color); 
+        }
+
+        .header1.visualm5:not(.mbr-fullscreen) {
+            padding-top: calc(var(--paddingTop) * 1rem);
+            padding-bottom: calc(var(--paddingBottom) * 1rem);
+        }
+
+        .header1.visualm5 .mbr-overlay {
+            background-color: var(--header-overlay-color);
+            opacity: var(--header-overlay-opacity);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .header1.visualm5 .image-wrapper {
+            padding-right: 18px;
+        }
+
+        .header1.visualm5 .image-wrapper img {
+            height: 700px;
+            object-fit: cover;
+            border-bottom-right-radius: 3em;
+        }
+
+        @media (max-width: 992px) {
+            .header1.visualm5 .container {
+                padding: 0 30px;
+            }
+            .header1.visualm5 .image-wrapper {
+                padding: 0;
+                margin-bottom: 50px;
+            }
+            .header1.visualm5 .image-wrapper img {
+                height: 350px;
+            }
+            .header1.visualm5 .title-wrapper {
+                padding: 0 30px;
+            }
+        }
+        
+        .header1.visualm5 .title-wrapper {
+            padding-right: 50px;
+        }
+
+        .header1.visualm5 .title-wrapper .mbr-section-title {
+            margin-bottom: 50px;
+            color: var(--COLOR-PUTIH); /* Judul Header Putih */
+        }
+        .header1.visualm5 .mbr-text {
+            margin-bottom: 0;
+            color: var(--COLOR-PUTIH); /* Teks Header Putih */
+        }
+        
+        .header1.visualm5 .mbr-section-btn {
+            text-align: right;
+        }
+        .header1.visualm5 .mbr-section-title, .header1.visualm5 .mbr-section-btn {
+            color: var(--COLOR-PUTIH);
+        }
+        /* Mengubah warna tombol header agar konsisten */
+        .header1.visualm5 .btn-primary {
+            background-color: var(--primary-color); /* Moka */
+            border-color: var(--primary-color);
+        }
+        
+        /* ========================================================= */
+        /* GAYA BLOK FITUR ASLI (features3) */
+        /* ========================================================= */
+        .features3.visualm5 {
+            background-color: var(--COLOR-PUTIH);
+        }
+        .features3.visualm5 .mbr-overlay {
+            background-color: var(--COLOR-PUTIH);
+            opacity: 0.9;
+        }
+        .features3.visualm5 .container-wrap .title-wrapper {
+            background-color: var(--container); /* Krem */
+        }
+        .features3.visualm5 .container-wrap .title-wrapper .mbr-section-title {
+            color: var(--COLOR-HITAM);
+        }
+        .features3.visualm5 .card .item .item-wrapper {
+            background-color: var(--mobirise-card); /* Putih */
+        }
+        .features3.visualm5 .card .item .item-wrapper .number-wrapper .number-wrap .mbr-iconfont {
+            color: var(--iconColor); /* Moka */
+        }
+        .features3.visualm5 .card .item .item-wrapper .number-wrapper .number-wrap .mbr-number {
+            color: var(--primary-color); /* Moka */
+        }
+        .features3.visualm5 .card .item .item-wrapper .list .item-wrap {
+            border: 2px solid var(--border); /* Moka */
+        }
+        .features3.visualm5 .card .item .item-wrapper .mbr-section-btn .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        /* ========================================================= */
+        /* GAYA KUSTOM TAMBAHAN */
+        /* ========================================================= */
+        .features1.visualm5 .card-wrapper {
+            background-color: var(--card); /* Abu Terang/Krem */
+        }
+        .gallery-block {
+             background-color: var(--COLOR-ABU-TERANG) !important;
+        }
+        .pricing-block {
+            background-color: var(--card) !important; /* Abu Terang/Krem */
+        }
+        .pricing-block .card {
+            border-color: var(--primary-color) !important;
+        }
+        .pricing-block .card .h1 {
+            color: var(--primary-color) !important; /* Moka */
+        }
+        .pricing-block .btn-outline-dark {
+            color: var(--COLOR-HITAM);
+            border-color: var(--COLOR-HITAM);
+        }
+        .pricing-block .btn-outline-dark:hover {
+            background-color: var(--COLOR-HITAM);
+            color: var(--COLOR-PUTIH);
+        }
+        .story-block {
+            background-color: var(--COLOR-PUTIH) !important;
+        }
+        .testimonials-slider {
+            background-color: var(--card) !important; /* Abu Terang/Krem */
+        }
+        .faq-block {
+            background-color: var(--COLOR-ABU-TERANG) !important;
+        }
+        .cta-social-block {
+            background-color: var(--COLOR-HITAM) !important;
+        }
+        .cta-social-block .btn-lg {
+            background-color: var(--COLOR-PUTIH) !important;
+            color: var(--primary-color) !important;
+        }
+        .discord-form-block {
+            background-color: var(--COLOR-PUTIH) !important;
+        }
+        .discord-form-block .btn-primary {
+            background-color: var(--primary-color) !important;
+            border-color: var(--primary-color) !important;
+        }
+
+        /* Partikel Container */
+        #particles-js {
+            z-index: 0; 
+        }
+
+    </style>
+</head>
+<body id="top">
+
+<div id="particles-js"></div>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#top">
+            <h3 class="mb-0" style="color: var(--primary-color); font-family: var(--font-heading); font-weight: 700;">Debora Photo</h3>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#features-block">Fitur Utama</a></li>
+                <li class="nav-item"><a class="nav-link" href="#features">Mengapa Kami</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Layanan</a></li>
+                <li class="nav-item"><a class="nav-link" href="#story">Cerita</a></li>
+                <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                <li class="nav-item"><a class="nav-link btn btn-sm ms-lg-3" href="#contact" style="background-color: var(--primary-color); color: white; font-weight: 600;">Hubungi</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section data-bs-version="5.1" class="header1 visualm5" id="header-main">
+
+    <div class="mbr-overlay" style="opacity: var(--header-overlay-opacity); background-color: var(--header-overlay-color);">
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-lg-5">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1582255757758-29230553755c?q=80&w=700&h=700&auto=format&fit=crop" alt="Foto Potret Fotografer">
+                </div>
+            </div>
+            <div class="col-12 col-lg-7">
+                <div class="title-wrapper">
+                    <div class="mbr-section-btn">
+                        <a class="btn btn-primary display-4" href="#gallery">Lihat Foto</a>
+                    </div>
+                    <h1 class="mbr-section-title display-1">Debora's World</h1>
+                    <p class="mbr-text display-7">
+                        Ini adalah proses kreatif dalam memvisualisasikan dan memberi bentuk pada ide, <br> menghasilkan
+                        penciptaan gambar yang abadi, memelihara emosi, dan <br> meningkatkan pengalaman hidup Anda.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section data-bs-version="5.1" class="features3 visualm5" id="features-block">
+    <div class="mbr-overlay" style="opacity: 0.9; background-color: var(--COLOR-PUTIH);"></div> 
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12 col-lg-6 container-wrap">
+                <div class="title-wrapper">
+                    <h2 class="mbr-section-title mbr-fonts-style display-2">Visual Tales</h2>
+                    <div class="mbr-section-btn"><a class="btn btn-secondary display-4" href="#gallery" style="background-color: var(--COLOR-MOCA); border-color: var(--COLOR-MOCA);">Lihat Portofolio</a></div>
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542038481309-8d76e336429f?q=80&w=1280&h=800&auto=format&fit=crop" alt="Pemandangan Foto">
+                    </div>
+                    <p class="mbr-text mbr-fonts-style display-7">Saksikan dunia melalui lensa **Debora**. Dari kota yang ramai hingga pemandangan yang tenang, setiap gambar menceritakan sebuah kisah yang menunggu untuk didengar. Bersiaplah untuk pesta visual!</p>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6 card">
+                <div class="item features-without-image">
+                     <div class="item-wrapper">
+                         <div class="number-wrapper">
+                        <div class="number-wrap">
+                            <span class="mbr-iconfont mobi-mbri-layers mobi-mbri"></span>
+                            <p class="mbr-number mbr-fonts-style display-5">01</p>
+                        </div>
+                    </div>
+                    <h3 class="mbr-card-title mbr-fonts-style display-5">Photo Magic</h3>
+                    <ul class="list mbr-fonts-style display-7" mbr-article="">
+                        <li class="item-wrap">Captions</li>
+                        <li class="item-wrap">Slide</li>
+                        <li class="item-wrap">Gallery</li>
+                        <li class="item-wrap">Effects</li>
+                    </ul>
+                    <p class="mbr-card-text mbr-fonts-style display-7">Benamkan diri Anda dalam visual yang menakjubkan. Galeri interaktif dan mode *slide* yang mulus menghidupkan seni fotografi Debora dengan keterangan yang menawan dan efek yang memukau.</p>
+                    <div class="mbr-section-btn cards-btn"><a class="btn btn-primary display-4" href="#contact">Tanya Sekarang</a></div>
+                  </div>
+                </div>
+                <div class="item features-without-image">
+                     <div class="item-wrapper">
+                         <div class="number-wrapper">
+                        <div class="number-wrap">
+                            <span class="mbr-iconfont mobi-mbri-layers mobi-mbri"></span>
+                            <p class="mbr-number mbr-fonts-style display-5">02</p>
+                        </div>
+                    </div>
+                    <h3 class="mbr-card-title mbr-fonts-style display-5">Storytelling</h3>
+                    <ul class="list mbr-fonts-style display-7" mbr-article="">
+                        <li class="item-wrap">Travel</li>
+                        <li class="item-wrap">Tales</li>
+                        <li class="item-wrap">Landing</li>
+                        <li class="item-wrap">Page</li>
+                    </ul>
+                    <p class="mbr-card-text mbr-fonts-style display-7">Bergabunglah dengan Debora dalam petualangan globalnya. Halaman khusus ini merangkai narasi di sekitar fotografi perjalanannya, menawarkan pandangan pribadi ke negeri-negeri yang jauh dan pengalaman tak terlupakan.</p>
+                    <div class="mbr-section-btn cards-btn"><a class="btn btn-primary display-4" href="#story">Baca Kisah</a></div>
+                  </div>
+                </div>
+                <div class="item features-without-image">
+                     <div class="item-wrapper">
+                         <div class="number-wrapper">
+                        <div class="number-wrap">
+                            <span class="mbr-iconfont mobi-mbri-layers mobi-mbri"></span>
+                            <p class="mbr-number mbr-fonts-style display-5">03</p>
+                        </div>
+                    </div>
+                    <h3 class="mbr-card-title mbr-fonts-style display-5">Ask Away</h3>
+                    <ul class="list mbr-fonts-style display-7" mbr-article="">
+                        <li class="item-wrap">QNA</li>
+                        <li class="item-wrap">Page</li>
+                        <li class="item-wrap">Submit</li>
+                        <li class="item-wrap">Questions</li>
+                    </ul>
+                    <p class="mbr-card-text mbr-fonts-style display-7">Punya pertanyaan mendesak untuk Debora? Bagian FAQ/QNA kami adalah jalur langsung Anda. Dapatkan jawaban atas pertanyaan Anda tentang karyanya, perjalanannya, atau apa pun yang memicu rasa ingin tahu Anda.</p>
+                    <div class="mbr-section-btn cards-btn"><a class="btn btn-primary display-4" href="#faq">Lihat FAQ</a></div>
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="features" class="features1 visualm5" style="background-image: var(--bg-value); background-size: cover;">
+    <div class="mbr-overlay" style="opacity: 0.7; background-color: var(--COLOR-HITAM);"></div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div class="card-wrapper" data-aos="fade-up">
+                    <div class="card-wrap">
+                        <div class="number-wrapper">
+                            <div class="number-wrap">
+                                <span class="mbr-iconfont mobi-mbri-more-horizontal mobi-mbri"></span>
+                                <p class="mbr-number mbr-fonts-style display-5"><b>01</b></p>
+                            </div>
+                        </div>
+                        <h4 class="mbr-card-title mbr-fonts-style display-5">Visi dan Kualitas</h4>
+                        <p class="mbr-text mbr-fonts-style display-7">Saksikan kejeniusan fotografi Debora. Dari pemandangan menakjubkan hingga potret intim, setiap gambar adalah portal ke momen lain. Bersiaplah untuk kekaguman visual.</p>
+                    </div>
+
+                    <div class="card-wrap">
+                        <div class="image-wrapper">
+                            <div class="decor-wrap"></div> 
+                            <img src="https://images.unsplash.com/photo-1628157778942-88849b2848f3?q=80&w=250&h=250&auto=format&fit=crop" alt="Potret Fotografer">
+                        </div>
+                        <div class="number-wrapper">
+                            <div class="number-wrap">
+                                <span class="mbr-iconfont mobi-mbri-more-vertical mobi-mbri"></span>
+                                <p class="mbr-number mbr-fonts-style display-5"><b>02</b></p>
+                            </div>
+                        </div>
+                        <h4 class="mbr-card-title mbr-fonts-style display-5">Narasi Abadi</h4>
+                        <p class="mbr-text mbr-fonts-style display-7">Di luar piksel, ada narasi. Setiap foto adalah bab dalam kisah Debora yang berkelanjutan. Ini bukan hanya gambar; ini adalah undangan untuk mengalami dunia melalui lensa unik dan emosional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="gallery-block text-center" style="background-color: var(--COLOR-ABU-TERANG);">
+    <div class="container">
+        <h2 class="mbr-fonts-style display-2 mb-5" data-aos="fade-down">
+            Karya Pilihan (Our Portfolio)
+        </h2>
+        <div class="row g-4 gallery-grid">
+            <div class="col-md-6 col-lg-4 gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                <a href="https://images.unsplash.com/photo-1594902347313-1a2f64b38d0c?q=80&w=1200&h=800&auto=format&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1594902347313-1a2f64b38d0c?q=80&w=600&h=400&auto=format&fit=crop" alt="Foto Pemandangan" class="img-fluid rounded shadow-sm">
+                </a>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                <a href="https://images.unsplash.com/photo-1522264871032-6a4a159957a0?q=80&w=800&h=1200&auto=format&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1522264871032-6a4a159957a0?q=80&w=400&h=600&auto=format&fit=crop" alt="Foto Potret" class="img-fluid rounded shadow-sm">
+                </a>
+            </div>
+             <div class="col-md-6 col-lg-4 gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                <a href="https://images.unsplash.com/photo-1517048704944-a0353c7c7f46?q=80&w=1200&h=800&auto=format&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1517048704944-a0353c7c7f46?q=80&w=600&h=400&auto=format&fit=crop" alt="Foto Produk" class="img-fluid rounded shadow-sm">
+                </a>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                <a href="https://images.unsplash.com/photo-1549488344-9d587f0b9911?q=80&w=1200&h=800&auto=format&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1549488344-9d587f0b9911?q=80&w=600&h=400&auto=format&fit=crop" alt="Foto Pernikahan" class="img-fluid rounded shadow-sm">
+                </a>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                <a href="https://images.unsplash.com/photo-1620286888497-6a693c06d863?q=80&w=800&h=1200&auto=format&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1620286888497-6a693c06d863?q=80&w=400&h=600&auto=format&fit=crop" alt="Foto Jalanan" class="img-fluid rounded shadow-sm">
+                </a>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                <a href="https://images.unsplash.com/photo-1579450392815-e8d179237957?q=80&w=1200&h=800&auto=format&fit=crop">
+                    <img src="https://images.unsplash.com/photo-1579450392815-e8d179237957?q=80&w=600&h=400&auto=format&fit=crop" alt="Foto Makanan" class="img-fluid rounded shadow-sm">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="pricing-block" style="background-color: var(--card);">
+    <div class="container">
+        <h2 class="mbr-fonts-style display-4 text-center mb-5" data-aos="fade-down">
+            Layanan & Paket Harga
+        </h2>
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card text-center p-4 shadow-lg border-0 h-100">
+                    <h3 class="card-title display-6 mb-3">Paket Dasar</h3>
+                    <p class="h1 mb-3">Rp 1.5 Juta</p>
+                    <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 250px;">
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> 2 Jam Pemotretan</li>
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> 20 Foto Edit Premium</li>
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> Galeri Online Pribadi</li>
+                        <li><span class="mbr-iconfont mobi-mbri-close" style="color: red;"></span> Cetak Foto Eksklusif</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-dark w-100">Pilih Paket</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card text-center p-4 shadow-lg h-100" style="border-width: 3px !important; border-color: var(--primary-color) !important;">
+                    <h3 class="card-title display-6 mb-3">Paket Premium</h3>
+                    <p class="h1 mb-3">Rp 3 Juta</p>
+                    <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 250px;">
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> 4 Jam Pemotretan</li>
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> **50 Foto Edit Premium**</li>
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> Galeri Online & USB Drive</li>
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> 5 Cetak Foto Eksklusif</li>
+                    </ul>
+                    <a href="#contact" class="btn w-100" style="background-color: var(--primary-color); color: white;">Pilih Paket Terbaik</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="card text-center p-4 shadow-lg border-0 h-100">
+                    <h3 class="card-title display-6 mb-3">Paket Kustom</h3>
+                    <p class="h1 mb-3">Negosiasi</p>
+                    <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 250px;">
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> Durasi Fleksibel</li>
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> Lokasi Multipel</li>
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> Tim Tambahan (Asisten/MUA)</li>
+                        <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> Lisensi Komersial Penuh</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-dark w-100">Hubungi untuk Detail</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="story" class="story-block" style="background-color: var(--COLOR-PUTIH);">
+    <div class="container">
+        <h2 class="mbr-fonts-style display-4 text-center mb-5" data-aos="fade-down">
+            Di Balik Lensa: Cerita Pendek
+        </h2>
+        <div class="row">
+            <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                <div class="story-post p-4 mb-4 rounded shadow-lg bg-light">
+                    <img src="https://images.unsplash.com/photo-1594902347313-1a2f64b38d0c?q=80&w=800&h=400&auto=format&fit=crop" alt="Behind the Scenes" class="img-fluid rounded mb-3">
+                    <h3 class="mbr-card-title display-5">Mengejar Cahaya Emas di Bromo</h3>
+                    <p class="mbr-text small text-muted">Ditulis pada 10 Oktober 2025</p>
+                    <p class="mbr-text">
+                        Subuh itu, kabut tebal menyelimuti lautan pasir Bromo. Kami harus menunggu berjam-jam, hampir putus asa, tapi momen *golden hour* yang muncul tiba-tiba mengubah segalanya. Fotografi memang tentang kesabaran, dan hadiahnya adalah momen tak terlupakan ini...
+                    </p>
+                    <a href="#" class="btn btn-sm btn-outline-dark">Baca Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="testimonials" class="testimonials-slider" style="background-color: var(--card);">
+    <div class="container">
+        <h2 class="mbr-fonts-style display-4 text-center mb-5" data-aos="fade-down">
+            Apa Kata Klien Kami
+        </h2>
+        
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-aos="fade-up">
+            <div class="carousel-inner p-5 rounded shadow-lg bg-white">
+                
+                <div class="carousel-item active">
+                    <p class="lead fst-italic">"Debora benar-benar menangkap esensi acara kami. Foto-fotonya bercerita, penuh emosi, dan editing-nya sangat berkelas. Layanan bintang lima!"</p>
+                    <footer class="blockquote-footer mt-3">Riana & Agung <cite title="Source Title">— Pasangan Pernikahan</cite></footer>
+                </div>
+                
+                <div class="carousel-item">
+                    <p class="lead fst-italic">"Sesi pemotretan produk untuk brand kami berjalan sangat lancar. Profesional, cepat, dan hasilnya melampaui ekspektasi. Sangat direkomendasikan."</p>
+                    <footer class="blockquote-footer mt-3">Budi Santoso <cite title="Source Title">— CEO Kreatif</cite></footer>
+                </div>
+
+                <div class="carousel-item">
+                    <p class="lead fst-italic">"Pekerjaan yang luar biasa! Galeri yang dikirimkan rapi, dan semua pertanyaan kami dijawab dengan sabar. Kami pasti akan kembali menggunakan jasa Debora."</p>
+                    <footer class="blockquote-footer mt-3">Keluarga Wijaya <cite title="Source Title">— Sesi Keluarga</cite></footer>
+                </div>
+
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true" style="filter: invert(100%);"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true" style="filter: invert(100%);"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="faq" class="faq-block" style="background-color: var(--COLOR-ABU-TERANG);">
+    <div class="container">
+        <h2 class="mbr-fonts-style display-4 text-center mb-5" data-aos="fade-down">
+            Pertanyaan yang Sering Diajukan (FAQ)
+        </h2>
+        <div class="accordion" id="faqAccordion" data-aos="fade-up">
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+                        Berapa lama proses editing foto?
+                    </button>
+                </h3>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">Waktu pengerjaan standar adalah 2-3 minggu, tergantung pada volume proyek saat ini. Kami akan memberikan perkiraan yang lebih akurat setelah sesi pemotretan.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false">
+                        Apakah Anda melayani sesi di luar kota?
+                    </button>
+                </h3>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">Ya, kami menerima pemotretan di luar kota atau luar negeri. Biaya transportasi dan akomodasi akan disesuaikan dan dibahas dalam proposal penawaran.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-social-block bg-dark text-white text-center">
+    <div class="container py-5" data-aos="fade-up">
+        <h2 class="display-5 mb-3">Siap Mengabadikan Momen Anda?</h2>
+        <p class="lead mb-4">Jangan ragu, hubungi kami sekarang juga untuk mendiskusikan visi Anda.</p>
+        
+        <a href="#contact" class="btn btn-lg mb-4" style="background-color: var(--COLOR-PUTIH); color: var(--primary-color); font-weight: 600;">
+            <span class="mbr-iconfont mobi-mbri-phone mobi-mbri"></span> Jadwalkan Konsultasi Gratis
+        </a>
+        
+        <div class="social-icons fs-3">
+            <a href="#" class="text-white mx-3"><span class="mbr-iconfont mobi-mbri-social-instagram mobi-mbri"></span></a>
+            <a href="#" class="text-white mx-3"><span class="mbr-iconfont mobi-mbri-social-facebook mobi-mbri"></span></a>
+            <a href="#" class="text-white mx-3"><span class="mbr-iconfont mobi-mbri-letter mobi-mbri"></span></a>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="discord-form-block" style="background-color: var(--COLOR-PUTIH);">
+    <div class="container">
+        <h2 class="mbr-fonts-style display-4 text-center mb-4" data-aos="fade-down">
+            Hubungi Kami
+        </h2>
+        <div class="row">
+            <div class="col-lg-6 mx-auto">
+                <form id="contactForm" class="p-4 rounded shadow-lg border" data-aos="fade-up">
+                    <p class="text-muted text-center mb-3">Kirimkan pesan cepat dan detail proyek Anda!</p>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Nama Anda</label>
+                        <input type="text" class="form-control" id="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Anda</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Pesan / Detail Proyek</label>
+                        <textarea class="form-control" id="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+                    <p id="formStatus" class="mt-3 text-center small"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="bg-dark text-white text-center p-3">
+    <p class="mb-0">© 2025 Debora Photography. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({
+        duration: 800,
+        once: true
+    });
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/simple-lightbox/2.14.2/simple-lightbox.min.js"></script>
+<script>
+    // Inisialisasi Lightbox untuk Galeri
+    const lightbox = new SimpleLightbox('#gallery .gallery-item a'); 
+</script>
+
+<script>
+    // FUNGSI KONTAK FORM YANG DIVERSIFIKASI (TANPA DISCORD WEBHOOK)
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value; 
+        const message = document.getElementById('message').value;
+        const status = document.getElementById('formStatus');
+
+        status.textContent = 'Memproses...';
+        status.style.color = '#007bff';
+
+        // Simulasi pengiriman data
+        setTimeout(() => {
+             status.textContent = `Pesan Anda ("${message.substring(0, 20)}...") berhasil terkirim! Kami akan segera menghubungi Anda di ${email}.`;
+             status.style.color = 'green';
+             document.getElementById('contactForm').reset();
+        }, 1500); 
+    });
+</script>
+
+<script>
+    particlesJS('particles-js', {
+        "particles": {
+            "number": { "value": 40, "density": { "enable": true, "value_area": 800 } },
+            "color": { "value": "#cccccc" }, 
+            "shape": { "type": "circle" },
+            "opacity": { "value": 0.5, "random": false, "anim": { "enable": false } },
+            "size": { "value": 3, "random": true, "anim": { "enable": false } },
+            "line_linked": {
+                "enable": true, "distance": 150, "color": "#cccccc", "opacity": 0.4, "width": 1
+            },
+            "move": {
+                "enable": true, "speed": 1, "direction": "none", "random": false,
+                "straight": false, "out_mode": "out", "bounce": false
+            }
+        },
+        "interactivity": {
+            "detect_on": "canvas",
+            "events": {
+                "onhover": { "enable": true, "mode": "grab" },
+                "onclick": { "enable": true, "mode": "push" },
+                "resize": true
+            },
+            "modes": {
+                "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+                "push": { "particles_nb": 4 }
+            }
+        },
+        "retina_detect": true
+    });
+</script>
+
+</body>
+</html>
