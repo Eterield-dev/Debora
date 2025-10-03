@@ -14,46 +14,38 @@
     
     <style>
         /* ========================================================= */
-        /* VARIABEL CSS KUSTOM DENGAN SKEMA HITAM, MOKA, PUTIH */
+        /* VARIABEL CSS KUSTOM */
         /* ========================================================= */
         :root {
             --paddingTop: 5;
             --paddingBottom: 5;
-            
-            /* Warna Dasar */
-            --COLOR-HITAM: #1A1A1A; /* Hitam Pekat */
-            --COLOR-MOCA: #967969; /* Moka/Coklat Lembut untuk Aksen */
-            --COLOR-CREAM: #F5F5DC; /* Krem Sangat Terang */
-            --COLOR-PUTIH: #FFFFFF;
-            --COLOR-ABU-TERANG: #FAFAFA;
-
-            /* Penyesuaian Variabel */
-            --bg-value: url('https://images.unsplash.com/photo-1549488344-9d587f0b9911?q=80&w=1920&h=1080&auto=format&fit=crop'); 
-            --card: var(--COLOR-ABU-TERANG); /* Card BG Kustom */
-            --icon: var(--COLOR-MOCA); /* Ikon */
-            --decor: var(--COLOR-MOCA);
-            --primary-color: var(--COLOR-MOCA); /* Warna Aksen Primer */
+            /* Ganti dengan URL gambar cover/header yang elegan */
+            --bg-value: url('https://images.unsplash.com/photo-1549488344-9d587f0b9911?q=80&w=1920&h=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); 
+            --card: #EBEFF0; /* Card BG Kustom - Abu Terang */
+            --icon: #AA7105; /* Warna Emas/Coklat Khas */
+            --decor: #AA7105;
+            --primary-color: #AA7105; /* Warna Aksen Primer */
             
             /* Variabel dari blok fitur Mobirise */
-            --container: var(--COLOR-CREAM); /* Container BG - Krem Moka Muda */
-            --mobirise-card: var(--COLOR-PUTIH); /* Card BG - Putih Bersih */
-            --iconColor: var(--COLOR-MOCA); /* Ikon menggunakan warna primer */
-            --border: var(--COLOR-MOCA); /* Border menggunakan warna primer */
+            --container: #F0EAD6; /* Container BG - Sedikit Krem/Kuning Emas Muda */
+            --mobirise-card: #F9F9F9; /* Card BG - Putih Bersih */
+            --iconColor: #AA7105; /* Ikon menggunakan warna primer */
+            --border: #AA7105; /* Border menggunakan warna primer */
             
             /* Background Header Baru */
-            --header-bg-color: var(--COLOR-HITAM); /* Hitam untuk Latar Belakang Header */
-            --header-overlay-color: var(--COLOR-HITAM);
-            --header-overlay-opacity: 0.5; /* Turunkan opasitas agar teks putih lebih kontras */
+            --header-bg-color: #00161D; /* Hitam Kebiruan */
+            --header-overlay-color: #ffffff;
+            --header-overlay-opacity: 0.7;
 
             /* FONT STYLES */
-            --font-heading: 'Playfair Display', serif; 
-            --font-body: 'Poppins', sans-serif; 
+            --font-heading: 'Playfair Display', serif; /* Elegan untuk Judul */
+            --font-body: 'Poppins', sans-serif; /* Modern & Mudah Dibaca untuk Teks */
         }
         
         /* Mengatur font dasar untuk seluruh dokumen */
         body {
             font-family: var(--font-body);
-            color: var(--COLOR-HITAM); /* Teks utama menjadi Hitam */
+            color: #333;
         }
 
         /* Mengatur Font untuk Judul */
@@ -70,19 +62,16 @@
         .display-6 { font-size: 1.25rem; }
         
         /* GAYA NAVIGASI */
-        .navbar-dark {
-            background-color: var(--COLOR-HITAM) !important;
-        }
         .navbar-dark .navbar-nav .nav-link {
             color: rgba(255, 255, 255, 0.85);
             font-weight: 400;
         }
         .navbar-dark .navbar-nav .nav-link:hover {
-            color: var(--primary-color); /* Hover Moka */
+            color: var(--primary-color);
         }
 
         /* ========================================================= */
-        /* GAYA DARI BLOK HEADER BARU */
+        /* GAYA DARI BLOK HEADER BARU (Konversi dari LESS/SCSS) */
         /* ========================================================= */
         section {
             position: relative;
@@ -90,7 +79,7 @@
         }
         
         .header1.visualm5 {
-            background-color: var(--header-bg-color); 
+            background-color: var(--header-bg-color); /* Dari @bg-value */
         }
 
         .header1.visualm5:not(.mbr-fullscreen) {
@@ -111,6 +100,8 @@
 
         .header1.visualm5 .image-wrapper {
             padding-right: 18px;
+            /* Jika reverseContent diaktifkan (perlu kode JS/backend untuk mengaktifkannya di sini) */
+            /* padding-right: 0; padding-left: 18px; */ 
         }
 
         .header1.visualm5 .image-wrapper img {
@@ -141,22 +132,22 @@
 
         .header1.visualm5 .title-wrapper .mbr-section-title {
             margin-bottom: 50px;
-            color: var(--COLOR-PUTIH); /* Judul Header Putih */
+            color: #ffffff; /* Dari blok Mobirise */
         }
         .header1.visualm5 .mbr-text {
             margin-bottom: 0;
-            color: var(--COLOR-PUTIH); /* Teks Header Putih */
+            color: #ffffff; /* Dari blok Mobirise */
         }
         
         .header1.visualm5 .mbr-section-btn {
             text-align: right;
         }
         .header1.visualm5 .mbr-section-title, .header1.visualm5 .mbr-section-btn {
-            color: var(--COLOR-PUTIH);
+            color: #FFFFFF;
         }
         /* Mengubah warna tombol header agar konsisten */
         .header1.visualm5 .btn-primary {
-            background-color: var(--primary-color); /* Moka */
+            background-color: var(--primary-color);
             border-color: var(--primary-color);
         }
         
@@ -164,87 +155,139 @@
         /* GAYA BLOK FITUR ASLI (features3) */
         /* ========================================================= */
         .features3.visualm5 {
-            background-color: var(--COLOR-PUTIH);
+            padding-top: calc(var(--paddingTop) * 1rem);
+            padding-bottom: calc(var(--paddingBottom) * 1rem);
+            position: relative;
+            z-index: 10;
+            background-color: #ffffff;
         }
         .features3.visualm5 .mbr-overlay {
-            background-color: var(--COLOR-PUTIH);
-            opacity: 0.9;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--overlayColor, #ffffff);
+            opacity: var(--overlayOpacity, 0.7);
+            z-index: 1;
         }
         .features3.visualm5 .container-wrap .title-wrapper {
-            background-color: var(--container); /* Krem */
+            position: sticky;
+            top: 0;
+            padding: 32px 50px;
+            background-color: var(--container);
+        }
+        /* ... Gaya features3 lainnya tetap sama ... */
+        @media (max-width: 992px) {
+            .features3.visualm5 .container-wrap .title-wrapper {
+                padding: 30px;
+            }
         }
         .features3.visualm5 .container-wrap .title-wrapper .mbr-section-title {
-            color: var(--COLOR-HITAM);
+            margin-bottom: 25px;
+            color: #000000;
+        }
+        .features3.visualm5 .container-wrap .title-wrapper .image-wrapper {
+            margin: 50px 0;
+        }
+        @media (max-width: 992px) {
+            .features3.visualm5 .container-wrap .title-wrapper .image-wrapper {
+                margin: 30px 0;
+            }
+        }
+        .features3.visualm5 .container-wrap .title-wrapper .image-wrapper img {
+            height: 450px;
+            width: 100%; 
+            object-fit: cover;
+            border-radius: 3em;
+        }
+        .features3.visualm5 .card {
+            padding: 50px;
         }
         .features3.visualm5 .card .item .item-wrapper {
-            background-color: var(--mobirise-card); /* Putih */
+            padding: 30px 50px;
+            background-color: var(--mobirise-card);
+            border-radius: 3em;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); 
         }
         .features3.visualm5 .card .item .item-wrapper .number-wrapper .number-wrap .mbr-iconfont {
-            color: var(--iconColor); /* Moka */
+            font-size: 64px;
+            display: block;
+            margin-right: 16px;
+            color: var(--iconColor);
         }
         .features3.visualm5 .card .item .item-wrapper .number-wrapper .number-wrap .mbr-number {
-            color: var(--primary-color); /* Moka */
+            margin-bottom: 0;
+            color: var(--primary-color); 
         }
         .features3.visualm5 .card .item .item-wrapper .list .item-wrap {
-            border: 2px solid var(--border); /* Moka */
+            padding: 10px 20px; 
+            border: 2px solid var(--border); 
+            margin: 0 8px 16px 0;
+            border-radius: 40px;
+            font-weight: 600; 
         }
         .features3.visualm5 .card .item .item-wrapper .mbr-section-btn .btn-primary {
             background-color: var(--primary-color);
             border-color: var(--primary-color);
         }
-        
         /* ========================================================= */
-        /* GAYA KUSTOM TAMBAHAN */
+        /* GAYA KUSTOM TAMBAHAN (features1 & lainnya) */
         /* ========================================================= */
         .features1.visualm5 .card-wrapper {
-            background-color: var(--card); /* Abu Terang/Krem */
+            padding: 50px;
+            border-radius: 3em;
+            background-color: var(--card);
+            display: flex;
+            justify-content: space-between;
+            position: relative; 
+            z-index: 2;
         }
-        .gallery-block {
-             background-color: var(--COLOR-ABU-TERANG) !important;
+        @media (max-width: 992px) { .features1.visualm5 .card-wrap:last-child { margin-left: 0; } }
+        .features1.visualm5 .card-wrap:last-child { 
+            width: 40%; 
+            margin-left: 70px; 
+            display: flex; 
+            flex-direction: column;
+            justify-content: center;
         }
-        .pricing-block {
-            background-color: var(--card) !important; /* Abu Terang/Krem */
+        .features1.visualm5 .image-wrapper { 
+            display: flex; 
+            align-items: center; 
+            margin-bottom: 30px; 
+        }
+        .features1.visualm5 .image-wrapper img {
+            border-radius: 1.5em; 
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+        .gallery-item img {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer; object-fit: cover;
+            height: 300px; width: 100%;
+        }
+        .gallery-item img:hover { 
+            transform: scale(1.03); 
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) !important;
         }
         .pricing-block .card {
-            border-color: var(--primary-color) !important;
+            border-radius: 1.5em;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
-        .pricing-block .card .h1 {
-            color: var(--primary-color) !important; /* Moka */
+        .pricing-block .card:hover {
+             transform: translateY(-5px);
+             box-shadow: 0 1rem 3rem rgba(0,0,0,.175)!important;
         }
-        .pricing-block .btn-outline-dark {
-            color: var(--COLOR-HITAM);
-            border-color: var(--COLOR-HITAM);
-        }
-        .pricing-block .btn-outline-dark:hover {
-            background-color: var(--COLOR-HITAM);
-            color: var(--COLOR-PUTIH);
-        }
-        .story-block {
-            background-color: var(--COLOR-PUTIH) !important;
-        }
-        .testimonials-slider {
-            background-color: var(--card) !important; /* Abu Terang/Krem */
-        }
-        .faq-block {
-            background-color: var(--COLOR-ABU-TERANG) !important;
-        }
-        .cta-social-block {
-            background-color: var(--COLOR-HITAM) !important;
-        }
-        .cta-social-block .btn-lg {
-            background-color: var(--COLOR-PUTIH) !important;
-            color: var(--primary-color) !important;
-        }
-        .discord-form-block {
-            background-color: var(--COLOR-PUTIH) !important;
-        }
-        .discord-form-block .btn-primary {
-            background-color: var(--primary-color) !important;
-            border-color: var(--primary-color) !important;
+        .discord-form-block form {
+            border-radius: 1.5em !important;
         }
 
         /* Partikel Container */
         #particles-js {
+            position: fixed; 
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
             z-index: 0; 
         }
 
@@ -304,14 +347,14 @@
     </div>
 </section>
 <section data-bs-version="5.1" class="features3 visualm5" id="features-block">
-    <div class="mbr-overlay" style="opacity: 0.9; background-color: var(--COLOR-PUTIH);"></div> 
+    <div class="mbr-overlay" style="opacity: 0.7; background-color: #ffffff;"></div> 
 
     <div class="container-fluid">
         <div class="row">
             <div class="col-12 col-lg-6 container-wrap">
                 <div class="title-wrapper">
                     <h2 class="mbr-section-title mbr-fonts-style display-2">Visual Tales</h2>
-                    <div class="mbr-section-btn"><a class="btn btn-secondary display-4" href="#gallery" style="background-color: var(--COLOR-MOCA); border-color: var(--COLOR-MOCA);">Lihat Portofolio</a></div>
+                    <div class="mbr-section-btn"><a class="btn btn-secondary display-4" href="#gallery">Lihat Portofolio</a></div>
                     <div class="image-wrapper">
                         <img src="https://images.unsplash.com/photo-1542038481309-8d76e336429f?q=80&w=1280&h=800&auto=format&fit=crop" alt="Pemandangan Foto">
                     </div>
@@ -383,7 +426,7 @@
 
 
 <section id="features" class="features1 visualm5" style="background-image: var(--bg-value); background-size: cover;">
-    <div class="mbr-overlay" style="opacity: 0.7; background-color: var(--COLOR-HITAM);"></div>
+    <div class="mbr-overlay"></div>
 
     <div class="container-fluid">
         <div class="row">
@@ -420,7 +463,7 @@
     </div>
 </section>
 
-<section id="gallery" class="gallery-block text-center" style="background-color: var(--COLOR-ABU-TERANG);">
+<section id="gallery" class="gallery-block text-center" style="background-color: #f8f9fa;">
     <div class="container">
         <h2 class="mbr-fonts-style display-2 mb-5" data-aos="fade-down">
             Karya Pilihan (Our Portfolio)
@@ -470,7 +513,7 @@
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
                 <div class="card text-center p-4 shadow-lg border-0 h-100">
                     <h3 class="card-title display-6 mb-3">Paket Dasar</h3>
-                    <p class="h1 mb-3">Rp 1.5 Juta</p>
+                    <p class="h1 mb-3" style="color: var(--primary-color);">Rp 1.5 Juta</p>
                     <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 250px;">
                         <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> 2 Jam Pemotretan</li>
                         <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> 20 Foto Edit Premium</li>
@@ -482,9 +525,9 @@
             </div>
 
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                <div class="card text-center p-4 shadow-lg h-100" style="border-width: 3px !important; border-color: var(--primary-color) !important;">
+                <div class="card text-center p-4 shadow-lg border-primary h-100" style="border-width: 3px !important;">
                     <h3 class="card-title display-6 mb-3">Paket Premium</h3>
-                    <p class="h1 mb-3">Rp 3 Juta</p>
+                    <p class="h1 mb-3" style="color: var(--primary-color);">Rp 3 Juta</p>
                     <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 250px;">
                         <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> 4 Jam Pemotretan</li>
                         <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> **50 Foto Edit Premium**</li>
@@ -498,7 +541,7 @@
             <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
                 <div class="card text-center p-4 shadow-lg border-0 h-100">
                     <h3 class="card-title display-6 mb-3">Paket Kustom</h3>
-                    <p class="h1 mb-3">Negosiasi</p>
+                    <p class="h1 mb-3" style="color: var(--primary-color);">Negosiasi</p>
                     <ul class="list-unstyled text-start mx-auto mb-4" style="max-width: 250px;">
                         <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> Durasi Fleksibel</li>
                         <li><span class="mbr-iconfont mobi-mbri-check" style="color: green;"></span> Lokasi Multipel</li>
@@ -513,7 +556,7 @@
     </div>
 </section>
 
-<section id="story" class="story-block" style="background-color: var(--COLOR-PUTIH);">
+<section id="story" class="story-block" style="background-color: #fff;">
     <div class="container">
         <h2 class="mbr-fonts-style display-4 text-center mb-5" data-aos="fade-down">
             Di Balik Lensa: Cerita Pendek
@@ -572,7 +615,7 @@
     </div>
 </section>
 
-<section id="faq" class="faq-block" style="background-color: var(--COLOR-ABU-TERANG);">
+<section id="faq" class="faq-block" style="background-color: #f8f9fa;">
     <div class="container">
         <h2 class="mbr-fonts-style display-4 text-center mb-5" data-aos="fade-down">
             Pertanyaan yang Sering Diajukan (FAQ)
@@ -607,7 +650,7 @@
         <h2 class="display-5 mb-3">Siap Mengabadikan Momen Anda?</h2>
         <p class="lead mb-4">Jangan ragu, hubungi kami sekarang juga untuk mendiskusikan visi Anda.</p>
         
-        <a href="#contact" class="btn btn-lg mb-4" style="background-color: var(--COLOR-PUTIH); color: var(--primary-color); font-weight: 600;">
+        <a href="#contact" class="btn btn-lg mb-4" style="background-color: white; color: var(--primary-color); font-weight: 600;">
             <span class="mbr-iconfont mobi-mbri-phone mobi-mbri"></span> Jadwalkan Konsultasi Gratis
         </a>
         
@@ -619,7 +662,7 @@
     </div>
 </section>
 
-<section id="contact" class="discord-form-block" style="background-color: var(--COLOR-PUTIH);">
+<section id="contact" class="discord-form-block" style="background-color: #fff;">
     <div class="container">
         <h2 class="mbr-fonts-style display-4 text-center mb-4" data-aos="fade-down">
             Hubungi Kami
@@ -640,7 +683,7 @@
                         <label for="message" class="form-label">Pesan / Detail Proyek</label>
                         <textarea class="form-control" id="message" rows="4" required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+                    <button type="submit" class="btn btn-primary w-100" style="background-color: var(--primary-color); border-color: var(--primary-color);">Kirim Pesan</button>
                     <p id="formStatus" class="mt-3 text-center small"></p>
                 </form>
             </div>
